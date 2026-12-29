@@ -142,6 +142,10 @@
             );
         }
 
+        //Web: sahne 1280x720 çizildiği için geniş pencerelerde boşluk kalmasın,
+        //oyun 16:9 oranında ortalansın.
+        gdjs.projectData.properties.adaptGameResolutionAtRuntime = false;
+
         //Initialization
         var game = new gdjs.RuntimeGame(gdjs.projectData, gdjs.runtimeGameOptions);
 
