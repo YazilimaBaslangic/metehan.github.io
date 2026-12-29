@@ -1,0 +1,5 @@
+# Windows sürümü web'de gerekmez ve GitHub'ın 100 MB dosya sınırını aşar
+game-windows/
+game-windows.exe
+
+.claude/

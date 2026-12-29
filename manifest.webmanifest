@@ -1,0 +1,10 @@
+{
+  "name": "Penaltı Ustası",
+  "short_name": "Penaltı Ustası",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
